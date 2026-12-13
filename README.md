@@ -16,16 +16,10 @@ Dark mode tile switches the GTK 3/4 apps and the whole shell to dark at once.
 
 Nothing in this package touches your system until you run `install.sh`.
 
-## Preview of the layout
-
-```
-┌──────────────────────────────────────────────────────────────────────────┐
-│  ⊞  [⌕ Search]   [ ] [ ] [ ] [ ]      [♪] [wifi] [▭]  ⌃  1:42 PM  🔔    │ 48px
-└──────────────────────────────────────────────────────────────────────────┘
-       ▲                  ▲                ▲      ▲            ▲
-   Start menu      apps (center)     status     hidden      notifications
-                                      icons     icons       (far right)
-```
+## Screenshots
+<img width="1366" height="768" alt="screenshot1" src="https://github.com/user-attachments/assets/ab9bcdd6-fb2a-4ca0-b361-0836db41c310" />
+<img width="1366" height="768" alt="screenshot" src="https://github.com/user-attachments/assets/f6a0e91f-7567-471f-b9cf-15b1aef6956b" />
+<img width="1366" height="768" alt="screenshot2" src="https://github.com/user-attachments/assets/336d759e-94d3-4502-907c-e04ecaa48959" />
 
 ## Files
 
@@ -540,6 +534,7 @@ other daemon, or keep it and treat the panel as a calendar.
 
 ## Notes / limitations
 
+- It is First Full vibecoded project of me. So sorry if you find any bug.
 - The taskbar is created on the first screen (`Quickshell.screens[0]`). For a
   multi-monitor bar, wrap the windows in `Variants { model: Quickshell.screens }`.
 - Flyouts sit above the taskbar, not at the screen edge: `shell.qml` reads the
