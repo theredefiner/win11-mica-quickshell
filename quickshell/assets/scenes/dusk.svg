@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="64" viewBox="0 0 128 64">
+  <defs>
+    <radialGradient id="sunDusk" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe0a3"/>
+      <stop offset="0.5" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#f2536b"/>
+    </radialGradient>
+    <linearGradient id="hillDusk" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#c264b0"/>
+      <stop offset="1" stop-color="#6a2c78"/>
+    </linearGradient>
+  </defs>
+  <!-- Free-floating shapes: no edge of the canvas is filled. -->
+  <circle cx="86" cy="26" r="17" fill="#ff9d5c" opacity="0.28"/>
+  <circle cx="86" cy="26" r="10.5" fill="url(#sunDusk)"/>
+  <g fill="#ffd6ef">
+    <circle cx="30" cy="12" r="1.7"/>
+    <circle cx="44" cy="20" r="1.2"/>
+    <circle cx="108" cy="32" r="1.5"/>
+  </g>
+  <path d="M20 50 C 28 32 44 24 62 24 C 80 24 96 32 104 50 C 88 56 36 56 20 50 Z" fill="url(#hillDusk)"/>
+</svg>

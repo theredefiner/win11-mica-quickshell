@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="64" viewBox="0 0 128 64">
+  <defs>
+    <radialGradient id="sunDay" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffbe0"/>
+      <stop offset="0.5" stop-color="#ffe14d"/>
+      <stop offset="1" stop-color="#ffb61e"/>
+    </radialGradient>
+    <linearGradient id="hillDay" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#8fd86a"/>
+      <stop offset="1" stop-color="#3f9e3c"/>
+    </linearGradient>
+  </defs>
+  <!-- Free-floating shapes: no edge of the canvas is filled. -->
+  <g stroke="#ffcf33" stroke-width="2.4" stroke-linecap="round">
+    <line x1="78" y1="8" x2="78" y2="13"/>
+    <line x1="92" y1="14" x2="88" y2="18"/>
+    <line x1="64" y1="14" x2="68" y2="18"/>
+    <line x1="96" y1="27" x2="91" y2="27"/>
+    <line x1="65" y1="27" x2="60" y2="27"/>
+  </g>
+  <circle cx="78" cy="27" r="11" fill="url(#sunDay)"/>
+  <path d="M20 50 C 28 32 44 24 62 24 C 80 24 96 32 104 50 C 88 56 36 56 20 50 Z" fill="url(#hillDay)"/>
+  <circle cx="31" cy="47" r="2.2" fill="#ff7ab8"/>
+  <circle cx="94" cy="47" r="2.2" fill="#ff7ab8"/>
+</svg>

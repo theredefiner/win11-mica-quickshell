@@ -1,0 +1,13 @@
+module qs
+
+singleton Theme 1.0 Theme.qml
+singleton Icons 1.0 Icons.qml
+singleton Net 1.0 Network.qml
+AppIcon 1.0 AppIcon.qml
+Taskbar 1.0 Taskbar.qml
+StartMenu 1.0 StartMenu.qml
+QuickSettings 1.0 QuickSettings.qml
+NotificationPanel 1.0 NotificationPanel.qml
+NotificationToast 1.0 NotificationToast.qml
+TrayFlyout 1.0 TrayFlyout.qml
+DismissCatcher 1.0 DismissCatcher.qml

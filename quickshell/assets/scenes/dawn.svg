@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="64" viewBox="0 0 128 64">
+  <defs>
+    <radialGradient id="sunDawn" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff7cf"/>
+      <stop offset="0.55" stop-color="#ffcf5c"/>
+      <stop offset="1" stop-color="#ff9a3c"/>
+    </radialGradient>
+    <linearGradient id="hillDawn" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#7fe0bd"/>
+      <stop offset="1" stop-color="#2fae86"/>
+    </linearGradient>
+  </defs>
+  <!-- Everything floats inside the canvas: nothing touches an edge, so the
+       shape has no straight border of its own. -->
+  <circle cx="82" cy="24" r="15" fill="#ffd76b" opacity="0.35"/>
+  <circle cx="82" cy="24" r="9.5" fill="url(#sunDawn)"/>
+  <path d="M20 50 C 28 32 44 24 62 24 C 80 24 96 32 104 50 C 88 56 36 56 20 50 Z" fill="url(#hillDawn)"/>
+  <g>
+    <path d="M34 44 C 33 40 33 37 34 35" stroke="#13855f" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <g fill="#ff5fa2">
+      <circle cx="34" cy="31.5" r="2.6"/>
+      <circle cx="37.6" cy="33.5" r="2.6"/>
+      <circle cx="36" cy="36.6" r="2.6"/>
+      <circle cx="32" cy="36.6" r="2.6"/>
+      <circle cx="30.4" cy="33.5" r="2.6"/>
+    </g>
+    <circle cx="34" cy="34" r="1.9" fill="#ffe066"/>
+  </g>
+</svg>
